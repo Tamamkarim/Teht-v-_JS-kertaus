@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="t2.css">
+  <script src="t2.js" defer></script>
+</head>
+
+<body>
+  <h1>Restaurants</h1>
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Address</th>
+    </tr>
+    <!-- add restaurants here -->
+    <tr>
+      <td>McDonald's</td>
+      <td>123 Main St</td>
+  </table>
+  <!-- modal -->
+  <dialog>
+    <!-- add restaurant info here when restaurant is clicked -->
+
+    <div class="restaurant-info">
+      <h2>McDonald's</h2>
+      <p><strong>Address:</strong> 123 Main St</p>
+      <p><strong>Postal code:</strong> 12345</p>
+      <p><strong>City:</strong> Anytown</p>
+      <p><strong>Phone:</strong> (123) 456-7890</p>
+      <p><strong>Company:</strong> McDonald's Corp</p>
+      <button class="close-button">Close</button>
+
+      <script>
+        document.querySelector('.close-button').addEventListener('click', () => {
+          document.querySelector('dialog').close();
+        });
+      </script>
+
+      
+  </dialog>
+</body>
+
+</html>
